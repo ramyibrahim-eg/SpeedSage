@@ -4,7 +4,7 @@ SpeedSage is a professional mobile application built with **React Native** that 
 
 The app focuses on **accuracy, performance, and usability**, while working reliably in both online and offline scenarios.
 
-[![Google Play Store](https://img.shields.io/badge/Google%20Play-Download-blue?logo=google-play)](https://play.google.com/store/apps/details?id=xcodes.website.screenlight)
+[![Google Play Store](https://img.shields.io/badge/Google%20Play-Download-blue?logo=google-play)](https://play.google.com/store/apps/details?id=xcodes.website.speedsage)
 
 ## 📱 Application Screenshots
 
